@@ -1,0 +1,508 @@
+{
+  "Instagram": {
+    "title": "Instagram API Setup",
+    "description": "Set up Instagram Basic Display API or Instagram Graph API for business accounts",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Create Facebook App",
+        "instructions": [
+          "Go to https://developers.facebook.com/",
+          "Click 'Create App'",
+          "Select 'Business' as the app type",
+          "Enter your app name and contact email",
+          "Click 'Create App'"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Add Instagram Basic Display",
+        "instructions": [
+          "In your Facebook app dashboard, click 'Add Product'",
+          "Find 'Instagram Basic Display' and click 'Set Up'",
+          "Add your Instagram account as a test user",
+          "Go to 'Instagram Basic Display' > 'Basic Display' in the left menu"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Get Access Token",
+        "instructions": [
+          "Copy your 'Instagram App ID'",
+          "Copy your 'Instagram App Secret'",
+          "Generate a long-lived access token using the Instagram Basic Display API",
+          "Your access token will be valid for 60 days"
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Get User ID",
+        "instructions": [
+          "Use the Instagram Basic Display API to get your user ID",
+          "Make a GET request to: https://graph.instagram.com/me?fields=id,username&access_token=YOUR_ACCESS_TOKEN",
+          "Copy the 'id' value from the response"
+        ]
+      },
+      {
+        "step": 5,
+        "title": "Business Account ID (Optional)",
+        "instructions": [
+          "If you have a business account, connect it to your Facebook page",
+          "Get the page ID from your Facebook page settings",
+          "This is only needed for business accounts"
+        ]
+      }
+    ],
+    "fields": {
+      "Access Token": "The long-lived access token from Instagram Basic Display API",
+      "User ID": "Your Instagram user ID from the API response",
+      "Business Account ID": "Your Facebook page ID (only for business accounts)"
+    }
+  },
+  "Twitter": {
+    "title": "Twitter API Setup",
+    "description": "Set up Twitter API v2 for posting tweets",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Apply for Twitter API Access",
+        "instructions": [
+          "Go to https://developer.twitter.com/",
+          "Sign in with your Twitter account",
+          "Click 'Apply for a developer account'",
+          "Fill out the application form",
+          "Wait for approval (can take 1-3 days)"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Create App",
+        "instructions": [
+          "Once approved, go to the Twitter Developer Portal",
+          "Click 'Create App'",
+          "Enter your app name and description",
+          "Select your use case",
+          "Click 'Create'"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Get API Keys",
+        "instructions": [
+          "In your app dashboard, go to 'Keys and Tokens'",
+          "Copy your 'API Key' (Consumer Key)",
+          "Copy your 'API Secret' (Consumer Secret)",
+          "Generate 'Access Token & Secret'",
+          "Copy both the Access Token and Access Token Secret"
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Set App Permissions",
+        "instructions": [
+          "Go to 'App Permissions'",
+          "Select 'Read and Write' permissions",
+          "Click 'Update' to save changes"
+        ]
+      }
+    ],
+    "fields": {
+      "API Key": "Your Twitter API Key (Consumer Key)",
+      "API Secret": "Your Twitter API Secret (Consumer Secret)",
+      "Access Token": "Your Twitter Access Token",
+      "Access Token Secret": "Your Twitter Access Token Secret"
+    }
+  },
+  "Facebook": {
+    "title": "Facebook API Setup",
+    "description": "Set up Facebook Graph API for posting to pages",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Create Facebook App",
+        "instructions": [
+          "Go to https://developers.facebook.com/",
+          "Click 'Create App'",
+          "Select 'Business' as the app type",
+          "Enter your app name and contact email",
+          "Click 'Create App'"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Add Facebook Login",
+        "instructions": [
+          "In your app dashboard, click 'Add Product'",
+          "Find 'Facebook Login' and click 'Set Up'",
+          "Choose 'Web' as your platform",
+          "Enter your site URL",
+          "Save changes"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Get App Credentials",
+        "instructions": [
+          "Go to 'Settings' > 'Basic'",
+          "Copy your 'App ID'",
+          "Copy your 'App Secret'",
+          "Add your domain to 'App Domains'"
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Create Page Access Token",
+        "instructions": [
+          "Go to 'Tools' > 'Graph API Explorer'",
+          "Select your app from the dropdown",
+          "Add permissions: pages_manage_posts, pages_read_engagement",
+          "Click 'Generate Access Token'",
+          "Copy the generated token"
+        ]
+      },
+      {
+        "step": 5,
+        "title": "Get Page ID",
+        "instructions": [
+          "Go to your Facebook page",
+          "Click 'About' in the left sidebar",
+          "Scroll down to find your 'Page ID'",
+          "Copy the Page ID number"
+        ]
+      }
+    ],
+    "fields": {
+      "Page Access Token": "The access token with page permissions",
+      "Page ID": "Your Facebook page ID",
+      "App ID": "Your Facebook app ID",
+      "App Secret": "Your Facebook app secret"
+    }
+  },
+  "TikTok": {
+    "title": "TikTok API Setup",
+    "description": "Set up TikTok for Developers API",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Create TikTok Developer Account",
+        "instructions": [
+          "Go to https://developers.tiktok.com/",
+          "Click 'Log In' and sign in with your TikTok account",
+          "Complete the developer verification process",
+          "Wait for approval (can take 1-2 days)"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Create App",
+        "instructions": [
+          "Once approved, go to the TikTok for Developers console",
+          "Click 'Create App'",
+          "Select 'Web App' as your platform",
+          "Enter your app name and description",
+          "Click 'Create'"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Get API Credentials",
+        "instructions": [
+          "In your app dashboard, go to 'App Info'",
+          "Copy your 'Client Key'",
+          "Copy your 'Client Secret'",
+          "Add your redirect URI"
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Get Access Token",
+        "instructions": [
+          "Go to 'Tools' > 'Generate Access Token'",
+          "Select the required permissions",
+          "Click 'Generate Token'",
+          "Copy the generated access token"
+        ]
+      }
+    ],
+    "fields": {
+      "Client Key": "Your TikTok app client key",
+      "Client Secret": "Your TikTok app client secret",
+      "Access Token": "Your TikTok access token"
+    }
+  },
+  "LinkedIn": {
+    "title": "LinkedIn API Setup",
+    "description": "Set up LinkedIn Marketing API",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Create LinkedIn App",
+        "instructions": [
+          "Go to https://www.linkedin.com/developers/",
+          "Click 'Create App'",
+          "Enter your app name and LinkedIn page",
+          "Upload your app logo",
+          "Click 'Create App'"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Configure OAuth 2.0",
+        "instructions": [
+          "Go to 'Auth' tab",
+          "Add your redirect URLs",
+          "Select the required scopes: w_member_social, r_liteprofile",
+          "Save changes"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Get API Credentials",
+        "instructions": [
+          "Go to 'Auth' tab",
+          "Copy your 'Client ID'",
+          "Copy your 'Client Secret'",
+          "Note your redirect URI"
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Get Access Token",
+        "instructions": [
+          "Use the OAuth 2.0 flow to get an access token",
+          "Make a POST request to: https://www.linkedin.com/oauth/v2/accessToken",
+          "Include your client_id, client_secret, and authorization code",
+          "Copy the access_token from the response"
+        ]
+      }
+    ],
+    "fields": {
+      "Client ID": "Your LinkedIn app client ID",
+      "Client Secret": "Your LinkedIn app client secret",
+      "Access Token": "Your LinkedIn access token"
+    }
+  },
+  "Pinterest": {
+    "title": "Pinterest API Setup",
+    "description": "Set up Pinterest API for posting pins",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Create Pinterest App",
+        "instructions": [
+          "Go to https://developers.pinterest.com/",
+          "Click 'Create App'",
+          "Enter your app name and description",
+          "Select your app type",
+          "Click 'Create App'"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Get App Credentials",
+        "instructions": [
+          "In your app dashboard, go to 'App Info'",
+          "Copy your 'App ID'",
+          "Copy your 'App Secret'",
+          "Add your redirect URI"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Get Access Token",
+        "instructions": [
+          "Go to 'Tools' > 'Generate Access Token'",
+          "Select the required scopes: boards:read, pins:read, pins:write",
+          "Click 'Generate Token'",
+          "Copy the generated access token"
+        ]
+      }
+    ],
+    "fields": {
+      "App ID": "Your Pinterest app ID",
+      "App Secret": "Your Pinterest app secret",
+      "Access Token": "Your Pinterest access token"
+    }
+  },
+  "Reddit": {
+    "title": "Reddit API Setup",
+    "description": "Set up Reddit API for posting to subreddits",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Create Reddit App",
+        "instructions": [
+          "Go to https://www.reddit.com/prefs/apps",
+          "Click 'Create App' or 'Create Another App'",
+          "Select 'script' as the app type",
+          "Enter your app name and description",
+          "For redirect URI, enter: http://localhost:8080",
+          "Click 'Create App'"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Get API Credentials",
+        "instructions": [
+          "After creating the app, you'll see your app details",
+          "Copy the 'Client ID' (the string under your app name)",
+          "Copy the 'Client Secret' (the secret key)",
+          "Note your app name and type"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Get Access Token",
+        "instructions": [
+          "Use Reddit's OAuth 2.0 flow",
+          "Make a POST request to: https://www.reddit.com/api/v1/access_token",
+          "Include your client_id, client_secret, username, and password",
+          "Copy the access_token from the response"
+        ]
+      }
+    ],
+    "fields": {
+      "Client ID": "Your Reddit app client ID",
+      "Client Secret": "Your Reddit app client secret",
+      "Username": "Your Reddit username",
+      "Password": "Your Reddit password"
+    }
+  },
+  "Snapchat": {
+    "title": "Snapchat API Setup",
+    "description": "Set up Snapchat Marketing API",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Create Snapchat Business Account",
+        "instructions": [
+          "Go to https://business.snapchat.com/",
+          "Click 'Get Started'",
+          "Create a business account",
+          "Verify your business information",
+          "Wait for approval"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Create App",
+        "instructions": [
+          "In your Snapchat Business dashboard",
+          "Go to 'Apps' section",
+          "Click 'Create App'",
+          "Enter your app name and description",
+          "Select your app type"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Get API Credentials",
+        "instructions": [
+          "In your app dashboard, go to 'API Credentials'",
+          "Copy your 'Client ID'",
+          "Copy your 'Client Secret'",
+          "Generate an access token"
+        ]
+      }
+    ],
+    "fields": {
+      "Client ID": "Your Snapchat app client ID",
+      "Client Secret": "Your Snapchat app client secret",
+      "Access Token": "Your Snapchat access token"
+    }
+  },
+  "YouTube": {
+    "title": "YouTube API Setup",
+    "description": "Set up YouTube Data API v3",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Create Google Cloud Project",
+        "instructions": [
+          "Go to https://console.cloud.google.com/",
+          "Click 'Create Project'",
+          "Enter your project name",
+          "Click 'Create'"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Enable YouTube Data API",
+        "instructions": [
+          "In your Google Cloud Console",
+          "Go to 'APIs & Services' > 'Library'",
+          "Search for 'YouTube Data API v3'",
+          "Click on it and click 'Enable'"
+        ]
+      },
+      {
+        "step": 3,
+        "title": "Create API Key",
+        "instructions": [
+          "Go to 'APIs & Services' > 'Credentials'",
+          "Click 'Create Credentials' > 'API Key'",
+          "Copy your API key",
+          "Click 'Restrict Key' and select 'YouTube Data API v3'"
+        ]
+      },
+      {
+        "step": 4,
+        "title": "Get Channel ID",
+        "instructions": [
+          "Go to your YouTube channel",
+          "Click on your profile picture",
+          "Click 'YouTube Studio'",
+          "Go to 'Settings' > 'Channel'",
+          "Copy your 'Channel ID'"
+        ]
+      },
+      {
+        "step": 5,
+        "title": "Set Up OAuth 2.0 (Optional)",
+        "instructions": [
+          "For uploading videos, you'll need OAuth 2.0",
+          "Go to 'APIs & Services' > 'Credentials'",
+          "Click 'Create Credentials' > 'OAuth 2.0 Client ID'",
+          "Configure your OAuth consent screen",
+          "Download the client configuration file"
+        ]
+      }
+    ],
+    "fields": {
+      "API Key": "Your Google Cloud API key",
+      "Channel ID": "Your YouTube channel ID",
+      "OAuth 2.0 Credentials": "Your OAuth 2.0 client configuration (for video uploads)"
+    }
+  },
+  "Threads": {
+    "title": "Threads API Setup",
+    "description": "Set up Threads API (Meta's new platform)",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Use Instagram API",
+        "instructions": [
+          "Threads uses the same API as Instagram",
+          "Follow the Instagram API setup instructions",
+          "Threads posts are managed through Instagram's API",
+          "Use your Instagram access token and user ID"
+        ]
+      },
+      {
+        "step": 2,
+        "title": "Get Threads Access",
+        "instructions": [
+          "Ensure your Instagram account is connected to Threads",
+          "Use the same access token as Instagram",
+          "Threads posts will appear on both platforms",
+          "No additional API setup required"
+        ]
+      }
+    ],
+    "fields": {
+      "Access Token": "Same as Instagram access token",
+      "User ID": "Same as Instagram user ID",
+      "Business Account ID": "Same as Instagram business account ID"
+    }
+  }
+}
